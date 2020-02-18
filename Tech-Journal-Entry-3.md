@@ -4,5 +4,6 @@ This was done by altering /etc/netplan/01-netcfg.yaml following the instructions
 
 I also added a new user named joseph, adding was the same as on centos but then to elevate this user's privileges I had to go to /etc/sudoers.tmp and add joseph under root with the same privileges. https://www.liquidweb.com/kb/add-user-grant-root-privileges-ubuntu-18-04/
 
+When following https://docs.docker.com/compose/wordpress/ you will have to make a file called docker_compose.yml follow the spacing exactly and miss-indents or extra spaces and you will run into errors. do not trust vim's default spacing, alter it to match the example exactly.
 
 
