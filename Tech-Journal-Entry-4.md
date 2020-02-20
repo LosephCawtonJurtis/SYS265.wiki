@@ -1,0 +1,1 @@
+Installing git was not difficult though setting up an internal repository I did struggle with but I found a tutorial that was easy to follow. I created the local repository in /techJournal/purgatory on docker01 and got git setup.
