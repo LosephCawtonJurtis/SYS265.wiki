@@ -21,4 +21,8 @@ to set up networking in Ubuntu specifically by going to /etc/netplan and editing
 
 make sure to follow correct indentations, click edit to see how it's supposed to be formatted. I've decided github is poopoo with text editing.
 
+https://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/netplan-how-to-configure-static-ip-address-in-ubuntu-18-04-using-netplan.html
+
+after that I ran into a dns resolution error which required me to follow the above tutorial to add `search: [joseph.local]` inbetween 'nameservers:' and 'addresses'
+
 
