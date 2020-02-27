@@ -7,8 +7,7 @@ I had no difficulty configuring network addresses and such in centOS
 I had to refer to this tutorial: https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-10-cosmic-cuttlefish-linux
 to set up networking in Ubuntu specifically by going to /etc/netplan and editing 50-cloud-init.yaml by replacing the original information there with:
 
-`
-network:
+`network:
   version: 2
   renderer: networkd
   ethernets:
