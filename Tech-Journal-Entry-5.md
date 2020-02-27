@@ -25,4 +25,5 @@ https://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/netplan-how-to-configure-st
 
 after that I ran into a dns resolution error which required me to follow the above tutorial to add `search: [joseph.local]` inbetween 'nameservers:' and 'addresses'
 
-
+useradd: cent0s
+adduser: ubuntu
