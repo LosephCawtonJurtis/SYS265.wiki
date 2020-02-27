@@ -19,6 +19,6 @@ to set up networking in Ubuntu specifically by going to /etc/netplan and editing
        addresses: [8.8.8.8,8.8.4.4]
 `
 
-make sure to follow correct indentations.
+make sure to follow correct indentations, click edit to see how it's supposed to be formatted. I've decided github is poopoo with text editing.
 
 
