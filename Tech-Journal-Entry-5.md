@@ -27,3 +27,6 @@ after that I ran into a dns resolution error which required me to follow the abo
 
 useradd: cent0s
 adduser: ubuntu
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1604
+this is the tutorial I used to copy rsa keys across the machines.
