@@ -30,3 +30,5 @@ adduser: ubuntu
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1604
 this is the tutorial I used to copy rsa keys across the machines.
+
+later on the next issue that was run into was that towards the end even after installing Prometheus with ansible myself as well as three other people in the room who were working on the same problem had run into an issue where even though the promethues was installed and running correctly according to systemctl and on the correct machines but despite that we couldn't interact with it or display the web gui at all. We spent over two hours trying to fix this one problem and it ended up just being that we had all forgotten to let it through the centOS firewall. So I guess a useful tip would be to always double check the firewall and make sure you're not forgetting to do simply dumb shit before you start addressing more complex issues as this will only make that problem worse.
